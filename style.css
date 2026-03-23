@@ -1,0 +1,96 @@
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:wght@700;800&family=Inter:wght@300;400;600&display=swap');
+
+body {
+  background-color: #121212; 
+  color: #E0E0E0; 
+  font-family: 'Inter', sans-serif;
+  font-size: 16px;
+  line-height: 1.6;
+  margin: 0;
+}
+
+h1, h2 {
+  font-family: 'Montserrat', sans-serif;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  margin-top: 0;
+}
+
+h1 {
+  color: #FFD700; 
+  font-weight: 800;
+  font-size: 42px;
+  margin-bottom: 10px;
+}
+
+h2 {
+  color: #FBC02D; 
+  font-weight: 700;
+  font-size: 20px;
+  border-left: 4px solid #FBC02D;
+  padding-left: 15px;
+  margin-bottom: 20px;
+}
+
+.card-white {
+  background-color: #1E1E1E; 
+  padding: 50px; 
+  box-shadow: 0px 15px 35px rgba(0,0,0,0.4); 
+  border-radius: 8px;
+  margin: 25px 0px;
+  text-align: center;
+  border: 1px solid #2C2C2C; 
+}
+
+.img-circle {
+  border-radius: 50%;
+  border: 4px solid #FBC02D; 
+  transition: all 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+}
+
+.img-circle:hover {
+  transform: rotate(5deg) scale(1.05);
+}
+
+.btn-blue {
+  color: #121212 !important; 
+  background-color: #FBC02D; 
+  font-family: 'Montserrat', sans-serif;
+  font-weight: 700;
+  text-transform: uppercase;
+  font-size: 14px;
+  letter-spacing: 1px;
+  padding: 16px 32px;
+  border-radius: 4px;
+  display: inline-block;
+  transition: all 0.3s ease;
+}
+
+.btn-blue:hover {
+  background-color: white;
+  transform: translateY(-3px);
+}
+
+.list-inline {
+  list-style: none;
+  padding: 0;
+  margin-top: 30px;
+}
+
+.list-inline a i {
+  font-family: 'Montserrat', sans-serif;
+  font-style: normal;
+  font-weight: 700;
+  text-transform: uppercase;
+  font-size: 13px;
+  letter-spacing: 2px;
+  color: #FBC02D;
+  border: 1px solid #FBC02D;
+  padding: 12px 24px;
+  transition: all 0.3s ease;
+}
+
+.list-inline a i:hover {
+  background-color: #FBC02D;
+  color: #121212;
+}
